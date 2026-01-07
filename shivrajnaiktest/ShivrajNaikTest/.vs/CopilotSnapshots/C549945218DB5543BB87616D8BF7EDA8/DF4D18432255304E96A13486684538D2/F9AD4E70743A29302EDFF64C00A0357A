@@ -1,0 +1,23 @@
+﻿{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "RateLimit": {
+    "DefaultRequestLimit": 100,
+    "DefaultTimeWindowSeconds": 60,
+    "UserSpecificLimits": {
+      "premium-user": {
+        "RequestLimit": 1000,
+        "TimeWindowSeconds": 60
+      },
+      "basic-user": {
+        "RequestLimit": 50,
+        "TimeWindowSeconds": 60
+      }
+    }
+  }
+}

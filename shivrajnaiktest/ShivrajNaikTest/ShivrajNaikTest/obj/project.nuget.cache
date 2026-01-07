@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "V70KNaKYNC8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SNK14\\source\\repos\\ShivrajNaikTest\\ShivrajNaikTest\\ShivrajNaikTest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SNK14\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\SNK14\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
